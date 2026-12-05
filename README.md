@@ -499,6 +499,12 @@ request and response** in `menuconfig` (verbose; turn it off afterwards).
 
 ## Licenses and credits
 
+- **Where it started.** This project began as a fork of
+  [airplay-esp32](https://github.com/rbouteiller/airplay-esp32) by Rémi
+  Bouteiller. The code has since been rewritten in full, but his project was
+  the starting point and the inspiration for this one. Thank you, Rémi! The
+  early versions in this repository's history carry his license (the
+  Non-Commercial License of that time) and are under it.
 - **This repository** is under the **Apache License 2.0**, Copyright 2026
   Kristian Dimitrov: [`LICENSE`](LICENSE), [`NOTICE`](NOTICE). The
   components in `components/` carry their own copy of the license and a
@@ -523,7 +529,7 @@ request and response** in `menuconfig` (verbose; turn it off afterwards).
 
 Sister project by the same author, for 5.1 / 7.1:
 [esp32-airplay2-surround](https://github.com/Kristian8606/esp32-airplay2-surround),
-a Gateway and one speaker per channel. The AirPlay 2 protocol, clock, Wi-Fi,
+a Streamer and one speaker per channel. The AirPlay 2 protocol, clock, Wi-Fi,
 web server and other components have the same origin; each project carries
 its own copy ([`docs/PORTING.md`](docs/PORTING.md)).
 AAC decoding through [fdk-aac](https://github.com/mstorsjo/fdk-aac).
